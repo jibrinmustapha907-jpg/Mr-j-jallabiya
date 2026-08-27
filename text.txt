@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MR J Jallabiya & Abaya</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+
+      <a href="#home" class="logo">
+        MR J
+        <span>Jallabiya & Abaya</span>
+      </a>
+
+      <button class="menu-btn">☰</button>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <!-- Home -->
+  <section id="home" class="hero">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">
+        LUXURY • MODEST • ELEGANT
+      </p>
+
+      <h1>
+        MR J
+        <span>Jallabiya & Abaya</span>
+      </h1>
+
+      <p>
+        Premium traditional and modest fashion made
+        for a confident and elegant look.
+      </p>
+
+      <a href="#collection" class="btn">
+        Explore Collection
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- Collection -->
+  <section id="collection" class="section">
+
+    <p class="eyebrow">
+      OUR COLLECTION
+    </p>
+
+    <h2>Luxury Styles</h2>
+
+    <div class="products">
+
+      <!-- Jallabiya -->
+      <article class="card">
+
+        <div class="product-art">
+          J
+        </div>
+
+        <h3>Luxury Jallabiya</h3>
+
+        <p>
+          Elegant designs for special occasions
+          and everyday style.
+        </p>
+
+        <a
+          class="order"
+          href="https://wa.me/2347060468228"
+          target="_blank"
+        >
+          Order on WhatsApp
+        </a>
+
+      </article>
+
+
+      <!-- Abaya -->
+      <article class="card">
+
+        <div class="product-art">
+          A
+        </div>
+
+        <h3>Premium Abaya</h3>
+
+        <p>
+          Beautiful modest fashion with
+          a refined luxury finish.
+        </p>
+
+        <a
+          class="order"
+          href="https://wa.me/2347060468228"
+          target="_blank"
+        >
+          Order on WhatsApp
+        </a>
+
+      </article>
+
+
+      <!-- Custom -->
+      <article class="card">
+
+        <div class="product-art">
+          MJ
+        </div>
+
+        <h3>Custom Style</h3>
+
+        <p>
+          Ask us about custom designs,
+          sizes and colours.
+        </p>
+
+        <a
+          class="order"
+          href="https://wa.me/2347060468228"
+          target="_blank"
+        >
+          Ask on WhatsApp
+        </a>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- About -->
+  <section id="about" class="about section">
+
+    <div>
+
+      <p class="eyebrow">
+        ABOUT MR J
+      </p>
+
+      <h2>
+        Wear Elegance.
+      </h2>
+
+      <p>
+        MR J Jallabiya & Abaya is a luxury fashion
+        brand focused on stylish, modest and quality
+        outfits.
+      </p>
+
+    </div>
+
+    <div class="quote">
+      "Style is confidence,
+      presented with elegance."
+    </div>
+
+  </section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="contact section">
+
+    <p class="eyebrow">
+      GET IN TOUCH
+    </p>
+
+    <h2>
+      Place Your Order
+    </h2>
+
+    <p>
+      Call us or send a WhatsApp message to ask
+      about products, sizes and orders.
+    </p>
+
+
+    <div class="contact-buttons">
+
+      <a
+        class="btn"
+        href="tel:09128201078"
+      >
+        Call: 09128201078
+      </a>
+
+
+      <a
+        class="btn gold"
+        href="https://wa.me/2347060468228"
+        target="_blank"
+      >
+        WhatsApp: 07060468228
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+
+    <p>
+      © <span id="year"></span>
+      MR J Jallabiya & Abaya.
+      All rights reserved.
+    </p>
+
+  </footer>
+
+
+  <!-- Floating WhatsApp -->
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/2347060468228"
+    target="_blank"
+  >
+    WA
+  </a>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
